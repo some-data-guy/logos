@@ -355,6 +355,30 @@ installs with. In `pawsy/`:
 | `icon_256x256.png` | Rounded square with transparent corners, for Unraid's Icon URL |
 | `lockup_light.svg`, `lockup_dark.svg` | Paw and name, for light and dark backgrounds |
 
+## payback
+
+A board game of dares for two players, each on their own phone: a black
+envelope at a slant, as if just handed over, closed by a red wax seal
+pressed with a lowercase p. In the game's own look: a satin black envelope
+(`#1f1b26` to `#060509`) with fine light edges, the seal in its lipstick red
+(`#e0144c`, lit `#ff5c86`, shaded `#7d0927`) and glowing on dark, on a smoke
+tile (`#2b2535` to `#110f16`) or a pearl one (`#fbf9fd` to `#e9e4f0`). The
+p is Jost Medium, as outlines. In `payback/`:
+
+| File | Use |
+| --- | --- |
+| `logo.svg` | Master mark, the smoke tile with its light edge, readable on light and dark |
+| `logo_light.svg` | Pearl tile, the seal without its glow, for light backgrounds |
+| `logo_dark.svg` | Smoke tile with its light edge, for dark backgrounds |
+| `mono.svg` | One colour: the envelope, its flap and the seal cut apart, the p cut out |
+| `favicon.svg` | Favicon drawn on a 16-unit grid (the seal a plain disc), pearl or smoke tile with `prefers-color-scheme` |
+| `favicon.ico` | 16, 32 and 48 px, the smoke tile |
+| `icon_180x180.png` | Apple touch icon, opaque, the smoke to its edges |
+| `icon_192x192.png`, `icon_512x512.png` | PWA icons, rounded smoke tile |
+| `icon_512x512_maskable.png` | PWA maskable icon, smoke to the edges, the envelope inside the safe zone |
+| `icon_256x256.png` | Transparent corners, the smoke tile with its light edge so it keeps its outline on a dark page, for Unraid's Icon URL |
+| `lockup_light.svg`, `lockup_dark.svg` | Mark and name; the name is the game's own face, outlined from Jost Light in lower case, as its title is set (SIL Open Font License 1.1) |
+
 ## pwa
 
 The offline-first base for the self-hosted web apps: a teal house with
