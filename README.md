@@ -182,6 +182,29 @@ The courier between services: a letter under a red wax seal, carried closed end 
 | `icon_256x256.png` | Transparent, for Unraid's Icon URL; a thin light edge keeps its outline on a dark page |
 | `lockup_light.svg`, `lockup_dark.svg` | Mark and name (Inter Bold, as outlines), for light and dark backgrounds |
 
+## dendrite
+
+A canvas for working out what to make: a dendrite, one stem forking twice
+into four tips, the right-most decided in red, as a question grows options
+and one is picked. In the canvas's own colours: the branches in its line
+grey (`#c3ccca` on dark, `#3b4549` on light), the decided tip in its stamp
+red (`#ff6b52` on dark, `#c4301c` on light), on a tile of its wall
+(`#2a3134` to `#1d2224`, or `#f7f8f7` to `#dfe2e1`). In `dendrite/`:
+
+| File | Use |
+| --- | --- |
+| `logo.svg` | Master mark, the dark tile with its lighter edge, readable on light and dark |
+| `logo_light.svg` | Pale tile, dark branches, for light backgrounds |
+| `logo_dark.svg` | Dark tile with its lighter edge, for dark backgrounds |
+| `mono.svg` | One colour: the tile with the dendrite cut out |
+| `favicon.svg` | Drawn for 16 px, simpler than the master: three tips, the left branch forking and the red tip alone on the right, strokes of two pixels; pale or dark tile with `prefers-color-scheme` |
+| `favicon.ico` | 16 and 32 px from the favicon's drawing, 48 px from the master, the dark tile |
+| `icon_180x180.png` | Apple touch icon, opaque, the dark tile to its edges |
+| `icon_192x192.png`, `icon_512x512.png` | PWA icons, rounded dark tile |
+| `icon_512x512_maskable.png` | PWA maskable icon, dark to the edges, the dendrite inside the safe zone |
+| `icon_256x256.png` | Transparent corners, the dark tile with its lighter edge so it keeps its outline on a dark page, for Unraid's Icon URL |
+| `lockup_light.svg`, `lockup_dark.svg` | Mark and name; the name is the canvas's own face, outlined from Newsreader Bold at its largest optical size (SIL Open Font License 1.1) |
+
 ## door
 
 somedataguy's sign-in front door: an arched door on its step, its keyhole in the sea chart's red, in sepia ink on parchment (the night chart in dark). In `door/`:
